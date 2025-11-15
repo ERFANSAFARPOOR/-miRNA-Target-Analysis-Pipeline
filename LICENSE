@@ -1,0 +1,64 @@
+MIT License
+
+Copyright (c) 2025 miRNA Target Analysis Pipeline
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Third-Party Software Acknowledgments:
+
+This software uses the following open-source packages:
+
+1. BioPython (https://biopython.org/)
+   - License: BioPython License Agreement
+   - Used for sequence analysis and NCBI Entrez queries
+
+2. pandas (https://pandas.pydata.org/)
+   - License: BSD 3-Clause License
+   - Used for data manipulation and CSV export
+
+3. MAFFT (https://mafft.cbrc.jp/alignment/software/)
+   - License: BSD License
+   - Used for multiple sequence alignment (optional)
+
+4. pytest (https://pytest.org/)
+   - License: MIT License
+   - Used for testing (development only)
+
+Please refer to each package's license for specific terms and conditions.
+
+---
+
+Citation Requirement:
+
+If you use this software in academic work, please cite:
+
+- NCBI Entrez: Sayers EW, et al. (2021) Database resources of the National 
+  Center for Biotechnology Information. Nucleic Acids Res 49(D1):D10-D17.
+
+- BioPython: Cock PJ, et al. (2009) Biopython: freely available Python tools 
+  for computational molecular biology and bioinformatics. Bioinformatics 
+  25(11):1422-1423.
+
+- MAFFT: Katoh K, Standley DM (2013) MAFFT multiple sequence alignment software 
+  version 7: improvements in performance and usability. Mol Biol Evol 30(4):772-780.
+
+- TargetScan (for seed matching methodology): Agarwal V, et al. (2015) 
+  Predicting effective microRNA target sites in mammalian mRNAs. eLife 4:e05005.

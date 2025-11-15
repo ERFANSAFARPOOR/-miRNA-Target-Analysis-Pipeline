@@ -1,0 +1,3 @@
+gene,accession,region,seed_type,start,end,site_len,AU_pct_pm30,dist_to_stop,context_seq,site_sequence
+BCL2,NM_000633.3,3UTR,8mer,4130,4137,8,65.0,2528,uccaauccug[UGCUGCU]auccugccaa,UGCUGCU
+BCL2,NM_000633.3,3UTR,7mer-A1,4131,4137,7,65.0,2529,ccaauccugu[GCUGCU]auccugccaa,GCUGCU

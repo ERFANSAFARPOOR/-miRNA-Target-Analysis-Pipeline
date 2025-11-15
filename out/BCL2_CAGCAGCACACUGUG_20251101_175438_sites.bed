@@ -1,0 +1,3 @@
+chrom	chromStart	chromEnd	name	score	region	AU_pct
+NM_000633.3	4130	4137	BCL2_8mer	1000	3UTR	65.0
+NM_000633.3	4131	4137	BCL2_7mer-A1	600	3UTR	65.0

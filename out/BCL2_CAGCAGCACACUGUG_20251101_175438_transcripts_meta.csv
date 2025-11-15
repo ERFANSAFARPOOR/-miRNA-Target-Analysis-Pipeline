@@ -1,0 +1,4 @@
+accession,description,organism,length_mrna,cds_start,cds_end,length_5utr,length_cds,length_3utr
+NM_001438935.1,"Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant 3, mRNA",Homo sapiens,1702,882,1479,882,597,223
+NM_000657.3,"Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant beta, mRNA",Homo sapiens,1595,882,1500,882,618,95
+NM_000633.3,"Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant alpha, mRNA",Homo sapiens,6881,882,1602,882,720,5279

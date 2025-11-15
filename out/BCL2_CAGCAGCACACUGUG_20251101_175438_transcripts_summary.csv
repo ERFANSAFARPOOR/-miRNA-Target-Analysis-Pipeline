@@ -1,0 +1,4 @@
+accession,description,organism,length_mrna,cds_start,cds_end,length_5utr,length_cds,length_3utr,5UTR_8mer,5UTR_7mer-m8,5UTR_7mer-A1,5UTR_6mer,CDS_8mer,CDS_7mer-m8,CDS_7mer-A1,CDS_6mer,3UTR_8mer,3UTR_7mer-m8,3UTR_7mer-A1,3UTR_6mer,unknown_8mer,unknown_7mer-m8,unknown_7mer-A1,unknown_6mer,total_sites,total_8mer,total_7mer
+NM_001438935.1,"Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant 3, mRNA",Homo sapiens,1702,882,1479,882,597,223,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NM_000657.3,"Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant beta, mRNA",Homo sapiens,1595,882,1500,882,618,95,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NM_000633.3,"Homo sapiens BCL2 apoptosis regulator (BCL2), transcript variant alpha, mRNA",Homo sapiens,6881,882,1602,882,720,5279,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,2,1,1
